@@ -16,7 +16,7 @@ namespace WikiClientLibrary;
 /// <summary>
 /// Provides static methods for API queries.
 /// </summary>
-internal static class RequestHelper
+public static class RequestHelper
 {
 
     public const int CONTINUATION_DONE = 0;
